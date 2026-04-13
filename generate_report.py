@@ -1016,9 +1016,11 @@ def add_references(story, styles):
     story.append(Paragraph("<b>Code Repository</b>", styles['SubHeading']))
     story.append(Paragraph(
         "The complete source code, experimental scripts, trained models, and this report "
-        "are available at the project GitHub repository. The repository includes a README "
-        "with setup instructions, and all experiments can be reproduced using the provided "
-        "random seeds (42, 123, 456).",
+        "are available at: <b>https://github.com/tiny900/rl-research-agents</b>",
+        styles['BodyText2']))
+    story.append(Paragraph(
+        "The repository includes a README with setup instructions, and all experiments "
+        "can be reproduced using the provided random seeds (42, 123, 456).",
         styles['BodyText2']))
 
 
